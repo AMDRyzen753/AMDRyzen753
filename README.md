@@ -27,12 +27,12 @@ I'm a passionate developer and system administrator specializing in server hosti
 
 ## 🔗 Contact
 
-- 📧 **Email**: s.slottke@kernhosting.net
-- 🌐 **Website**: Kernhosting.net
+- 📧 **Email**: s.slottke@kernhosting.com
+- 🌐 **Website**: Kernhosting.com
 
 ## 🎯 Current Projects
 
-- 🌐 **Kernhosting.net** - Professional Server Hosting Services
+- 🌐 **Kernhosting.com** - Professional Server Hosting Services
 - 🔧 Server Infrastructure Management
 - 🐧 Linux System Optimization
 
