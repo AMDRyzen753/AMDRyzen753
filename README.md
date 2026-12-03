@@ -1,96 +1,85 @@
 <div align="center">
 
-# Hey, ich bin Soren! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+# Sören Slottke
 
-**`Systemadministrator | DevOps Engineer | Hosting-Spezialist`**
+**Software Developer · System Administrator · DevOps**
 
-[![Website](https://img.shields.io/badge/Kernhosting.com-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kernhosting.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.slottke@kernhosting.com)
+Building software, reliable infrastructure and automated delivery pipelines.
 
-</div>
-
----
-
-### Über mich
-
-Ich bin leidenschaftlicher Systemadministrator und Entwickler mit Fokus auf **Server-Hosting**, **Linux-Infrastruktur** und **DevOps**. Bei [Kernhosting.com](https://kernhosting.com) sorge ich für zuverlässige, performante Hosting-Lösungen und robuste Server-Architekturen.
-
----
-
-### Tech Stack
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Infrastruktur**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**Entwicklung**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**Tools & Monitoring**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-### Aktuelle Projekte
-
-| Projekt | Beschreibung |
-|---|---|
-| [Kernhosting.com](https://kernhosting.com) | Professionelles Server-Hosting mit Fokus auf Performance und Zuverlässigkeit |
-| Infrastruktur-Management | Aufbau und Verwaltung skalierbarer Server-Architekturen |
-| Linux-Optimierung | Systemhärtung, Performance-Tuning und Automatisierung |
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AMDRyzen753&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="170" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AMDRyzen753&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="170" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AMDRyzen753&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+[HeldixClient](https://heldixclient.com/) · [KernHosting](https://kernhosting.com/) · [Contact](mailto:s.slottke@kernhosting.com)
 
 </div>
 
 ---
 
+## About
+
+I'm a developer and system administrator with a focus on desktop software, Linux infrastructure, networking and automation. I enjoy working across the entire technology stack — from application development to deployment and infrastructure operations.
+
+## Selected projects
+
+### [HeldixClient](https://heldixclient.com/)
+
+An independently developed Minecraft client built with Electron, combining game management, integrated communication and partner-server discovery.
+
+- Desktop application development and backend integration
+- Integrated text and voice communication
+- Stable and beta release channels
+- Automated builds with GitHub Actions
+- Microsoft Store distribution in preparation
+
+### [KernHosting](https://kernhosting.com/)
+
+Hosting infrastructure focused on performance, reliability and efficient operations.
+
+- Linux server administration and virtualization
+- Infrastructure management and network services
+- Monitoring, system hardening and automation
+
+## Technology stack
+
+**Software development**
+
+![Python](https://img.shields.io/badge/Python-20242b?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-20242b?style=flat-square&logo=node.js&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-20242b?style=flat-square&logo=electron&logoColor=white)
+![Go](https://img.shields.io/badge/Go-20242b?style=flat-square&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-20242b?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-20242b?style=flat-square)
+
+**Infrastructure & networking**
+
+![Linux](https://img.shields.io/badge/Linux-20242b?style=flat-square&logo=linux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-20242b?style=flat-square&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-20242b?style=flat-square&logo=ubuntu&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-20242b?style=flat-square&logo=proxmox&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-20242b?style=flat-square&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-20242b?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-20242b?style=flat-square&logo=apache&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-20242b?style=flat-square&logo=wireguard&logoColor=white)
+
+**Automation, observability & data**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20242b?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-20242b?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-20242b?style=flat-square&logo=grafana&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20242b?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-20242b?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-20242b?style=flat-square&logo=mongodb&logoColor=white)
+
+## Public repositories
+
+| Repository | Focus |
+| :--- | :--- |
+| [Cloudflare-ddns-Script](https://github.com/AMDRyzen753/Cloudflare-ddns-Script) | Dynamic DNS · Python |
+| [wg-easy-setup](https://github.com/AMDRyzen753/wg-easy-setup) | VPN setup · Shell |
+
+---
+
 <div align="center">
 
-*"Code is like humor. When you have to explain it, it's bad."* — Cory House
+**Build with purpose. Operate with reliability.**
 
-<img src="https://komarev.com/ghpvc/?username=AMDRyzen753&style=flat-square&color=58a6ff" alt="Profile Views" />
+[GitHub](https://github.com/AMDRyzen753) · [HeldixClient](https://heldixclient.com/) · [KernHosting](https://kernhosting.com/)
 
 </div>
