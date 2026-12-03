@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sören Slottke
+# Sören - AMD_Ryzen
 
 **Software Developer · System Administrator · DevOps**
 
